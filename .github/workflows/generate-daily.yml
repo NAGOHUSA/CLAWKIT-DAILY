@@ -1,8 +1,10 @@
 name: Generate Daily OpenClaw
 
 on:
-  schedule:
-    - cron:
+  # Hourly/daily schedule paused on 2026-06-04 (the cron line was left blank, which made
+  # this whole workflow invalid). To resume, add back e.g.:
+  #   schedule:
+  #     - cron: '0 9 * * *'
   workflow_dispatch:
     inputs:
       force_overwrite:
